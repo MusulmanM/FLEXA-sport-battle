@@ -65,8 +65,10 @@
   },
   "auth": {
     "title": "Sign in",
-    "subtitle": "FLEXA uses your Telegram account. No passwords, no phone number.",
+    "subtitle": "Sign in with Telegram or Google. No passwords, no phone number.",
     "telegramButton": "Continue with Telegram",
+    "or": "or",
+    "googleButton": "Continue with Google",
     "signingIn": "Signing you in…",
     "botAccessNote": "Telegram will ask if our bot may message you. We use it only for reminders and duel invites, and you can turn them off anytime.",
     "terms": "By continuing you confirm that you are at least 13 years old.",

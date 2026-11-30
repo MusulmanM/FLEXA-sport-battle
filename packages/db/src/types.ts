@@ -77,7 +77,7 @@ export type Database = {
       profile_private: {
         Row: {
           id: string
-          telegram_id: number
+          telegram_id: number | null
           telegram_username: string | null
           locale: string
           goal: Database["public"]["Enums"]["goal"] | null
@@ -91,7 +91,7 @@ export type Database = {
         } & Timestamps
         Insert: {
           id: string
-          telegram_id: number
+          telegram_id?: number | null
           telegram_username?: string | null
           locale?: string
           goal?: Database["public"]["Enums"]["goal"] | null

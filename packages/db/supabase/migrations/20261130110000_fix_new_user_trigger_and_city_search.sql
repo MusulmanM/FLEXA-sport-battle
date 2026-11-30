@@ -1,6 +1,12 @@
--- 1. Supabase Auth's admin "create user" inserts the row first and writes app_metadata in a
---    follow-up UPDATE, so an INSERT-only trigger never sees telegram_id. Create the profile on
---    INSERT or on the first UPDATE that carries telegram_id; never twice.
+-- 1. Profiles for every sign-in method we support.
+--    * Telegram: our server creates the auth user with the admin API. Supabase Auth inserts the
+--      row first and writes app_metadata.telegram_id in a follow-up UPDATE, so the trigger must
+--      also run on UPDATE (an INSERT-only trigger never saw telegram_id).
+--    * Google (Supabase OAuth provider): app_metadata.provider = 'google'; no Telegram id.
+--      Telegram can be linked later (bot features need it).
+--    Profiles are created exactly once; a telegram_id arriving later is attached if free.
+alter table public.profile_private alter column telegram_id drop not null;
+
 create or replace function public.handle_new_auth_user()
 returns trigger
 language plpgsql
@@ -9,25 +15,37 @@ set search_path = ''
 as $$
 declare
   tg_id bigint := nullif(new.raw_app_meta_data ->> 'telegram_id', '')::bigint;
+  provider text := new.raw_app_meta_data ->> 'provider';
+  meta jsonb := coalesce(new.raw_user_meta_data, '{}'::jsonb);
+  avatar text := coalesce(meta ->> 'avatar_url', meta ->> 'picture');
 begin
-  if tg_id is null or exists (select 1 from public.profiles where id = new.id) then
+  if exists (select 1 from public.profiles where id = new.id) then
+    if tg_id is not null then
+      update public.profile_private set telegram_id = tg_id
+      where id = new.id and telegram_id is null
+        and not exists (select 1 from public.profile_private where telegram_id = tg_id);
+    end if;
+    return new;
+  end if;
+
+  -- Telegram users get their profile once telegram_id is known; Google users right away.
+  if tg_id is null and provider is distinct from 'google' then
     return new;
   end if;
 
   insert into public.profiles (id, display_name, avatar_url)
   values (
     new.id,
-    left(coalesce(new.raw_user_meta_data ->> 'display_name', ''), 64),
-    case when (new.raw_user_meta_data ->> 'avatar_url') ~ '^https://'
-      then new.raw_user_meta_data ->> 'avatar_url' end
+    left(coalesce(meta ->> 'display_name', meta ->> 'full_name', meta ->> 'name', ''), 64),
+    case when avatar ~ '^https://' then avatar end
   );
 
   insert into public.profile_private (id, telegram_id, telegram_username, locale)
   values (
     new.id,
     tg_id,
-    new.raw_user_meta_data ->> 'telegram_username',
-    coalesce(nullif(new.raw_user_meta_data ->> 'locale', ''), 'uz')
+    meta ->> 'telegram_username',
+    coalesce(nullif(meta ->> 'locale', ''), 'uz')
   );
 
   return new;

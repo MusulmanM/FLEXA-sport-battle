@@ -2,6 +2,16 @@
 
 Choices that differ from, or fill gaps in, [SPEC.md](SPEC.md). Newest first.
 
+## 2026-11-30 — Google sign-in added (spec §5.1 said Telegram only)
+
+The product owner asked for Google sign-in next to Telegram. It uses Supabase Auth's built-in Google
+provider (PKCE; `/api/auth/google/start` → Google → `/auth/oauth-callback`). Google players get a
+profile without a Telegram id (`profile_private.telegram_id` is now nullable); a Telegram id that
+arrives later is attached to the same profile. Bot features (reminders, invites) need a linked
+Telegram account — a "link Telegram" setting comes with the bot phase. "One Telegram account = one
+player" still holds; Google accounts are weaker against multi-accounting, which the anti-cheat phase
+must account for.
+
 ## 2026-11-30 — Phase 1
 
 ### AI provider: Gemini behind an interface (spec §4 said Anthropic)

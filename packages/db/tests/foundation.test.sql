@@ -193,3 +193,16 @@ select tests.ok((select count(*) from public.profile_private where telegram_id =
 insert into public.geo_cities (id, country_code, name, ascii_name, search_text, latitude, longitude, population)
 values (9001, 'UZ', 'Toshbuloq', 'Toshbuloq', 'toshbuloq', 0, 0, 20000);
 select tests.ok((select id from public.search_cities('UZ', 'tosh') limit 1) = 1512569, 'Tashkent ranks first for "tosh"');
+
+-- Google sign-in (Supabase OAuth provider): profile without a Telegram id.
+insert into auth.users (id, email, raw_app_meta_data, raw_user_meta_data) values
+  ('66666666-6666-6666-6666-666666666666', 'g@test.invalid', '{"provider":"google","providers":["google"]}',
+   '{"full_name":"Gulnora G","avatar_url":"https://lh3.googleusercontent.com/a/x"}');
+select tests.ok((select display_name from public.profiles where id = '66666666-6666-6666-6666-666666666666') = 'Gulnora G', 'Google user gets a profile with the Google name');
+select tests.ok((select telegram_id is null from public.profile_private where id = '66666666-6666-6666-6666-666666666666'), 'Google user has no Telegram id');
+-- Plain email sign-ups (not offered by the app) get no profile.
+insert into auth.users (id, email, raw_app_meta_data) values ('77777777-7777-7777-7777-777777777777', 'e@test.invalid', '{"provider":"email"}');
+select tests.ok(not exists (select 1 from public.profiles where id = '77777777-7777-7777-7777-777777777777'), 'email-only sign-ups get no profile');
+-- A Telegram id that arrives later is attached once.
+update auth.users set raw_app_meta_data = '{"provider":"google","telegram_id":1006}' where id = '66666666-6666-6666-6666-666666666666';
+select tests.ok((select telegram_id from public.profile_private where id = '66666666-6666-6666-6666-666666666666') = 1006, 'Telegram id linked to the Google profile');

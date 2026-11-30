@@ -39,6 +39,10 @@ test.describe("public pages", () => {
     await expect(page).toHaveURL(/\/en\/login$/)
     const button = page.getByRole("link", { name: "Continue with Telegram" })
     await expect(button).toHaveAttribute("href", /\/api\/auth\/telegram\/start\?locale=en/)
+    await expect(page.getByRole("link", { name: "Continue with Google" })).toHaveAttribute(
+      "href",
+      /\/api\/auth\/google\/start\?locale=en/,
+    )
   })
 
   test("login page shows a translated error", async ({ page }) => {

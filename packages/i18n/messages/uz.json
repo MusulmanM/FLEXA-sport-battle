@@ -65,8 +65,10 @@
   },
   "auth": {
     "title": "Kirish",
-    "subtitle": "FLEXA Telegram akkauntingiz orqali ishlaydi. Parol ham, telefon raqam ham kerak emas.",
+    "subtitle": "Telegram yoki Google orqali kiring. Parol ham, telefon raqam ham kerak emas.",
     "telegramButton": "Telegram bilan davom etish",
+    "or": "yoki",
+    "googleButton": "Google bilan davom etish",
     "signingIn": "Kirilmoqda…",
     "botAccessNote": "Telegram botimiz sizga yozishiga ruxsat soʻraydi. U faqat eslatma va duel taklifi uchun, istalgan payt oʻchirib qoʻyish mumkin.",
     "terms": "Davom etish orqali 13 yoshdan katta ekaningizni tasdiqlaysiz.",
