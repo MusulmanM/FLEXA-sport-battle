@@ -179,3 +179,17 @@ select tests.ok((select count(*) from public.profile_private) >= 1, 'service rol
 update public.profiles set display_name = display_name where id = '22222222-2222-2222-2222-222222222222';
 select tests.ok((select count(*) from public.profile_by_friend_code('XXXXXXXX')) = 0, 'service role can call the invite card');
 rollback;
+
+-- Supabase Auth's admin API inserts the user first and sets app_metadata in a second statement.
+insert into auth.users (id, email) values ('55555555-5555-5555-5555-555555555555', 'tg5@test.invalid');
+select tests.ok(not exists (select 1 from public.profiles where id = '55555555-5555-5555-5555-555555555555'), 'no profile without telegram_id');
+update auth.users set raw_app_meta_data = '{"provider":"email","telegram_id":1005}', raw_user_meta_data = '{"display_name":"Late"}'
+where id = '55555555-5555-5555-5555-555555555555';
+select tests.ok((select display_name from public.profiles where id = '55555555-5555-5555-5555-555555555555') = 'Late', 'profile created when telegram_id arrives by update');
+update auth.users set raw_app_meta_data = '{"provider":"email","telegram_id":1005,"x":1}' where id = '55555555-5555-5555-5555-555555555555';
+select tests.ok((select count(*) from public.profile_private where telegram_id = 1005) = 1, 'later metadata updates do not duplicate the profile');
+
+-- A known alternate name at word start beats smaller places whose own name starts with the query.
+insert into public.geo_cities (id, country_code, name, ascii_name, search_text, latitude, longitude, population)
+values (9001, 'UZ', 'Toshbuloq', 'Toshbuloq', 'toshbuloq', 0, 0, 20000);
+select tests.ok((select id from public.search_cities('UZ', 'tosh') limit 1) = 1512569, 'Tashkent ranks first for "tosh"');
