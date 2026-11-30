@@ -1,0 +1,21 @@
+{
+  "name": "@flexa/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Supabase schema (migrations, RLS), generated types and data import scripts.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "bash scripts/test-migrations.sh",
+    "import:cities": "tsx --env-file-if-exists=../../.env.local scripts/import-geonames.ts",
+    "types": "supabase gen types typescript --project-id \"$SUPABASE_PROJECT_REF\" --schema public > src/types.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "fflate": "^0.8.3"
+  }
+}

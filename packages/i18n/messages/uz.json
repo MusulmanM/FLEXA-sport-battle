@@ -1,0 +1,291 @@
+{
+  "meta": {
+    "title": "FLEXA — Kuchingni koʻrsat!",
+    "description": "Haqiqiy sportda bellash. Telefon kamerasi takrorlarni sanaydi, GPS yugurishni oʻlchaydi, har bir takror bayrogʻingni reytingda koʻtaradi."
+  },
+  "common": {
+    "appName": "FLEXA",
+    "tagline": "Kuchingni koʻrsat!",
+    "back": "Orqaga",
+    "next": "Keyingi",
+    "skip": "Oʻtkazib yuborish",
+    "save": "Saqlash",
+    "saving": "Saqlanmoqda…",
+    "saved": "Saqlandi",
+    "cancel": "Bekor qilish",
+    "continue": "Davom etish",
+    "done": "Tayyor",
+    "retry": "Qayta urinish",
+    "close": "Yopish",
+    "loading": "Yuklanmoqda…",
+    "search": "Qidirish",
+    "edit": "Tahrirlash",
+    "copy": "Nusxalash",
+    "copied": "Nusxalandi",
+    "share": "Ulashish",
+    "remove": "Oʻchirish",
+    "accept": "Qabul qilish",
+    "decline": "Rad etish",
+    "comingSoon": "Tez orada",
+    "comingSoonBody": "Bu boʻlim ustida ishlayapmiz. Yaqin yangilanishda chiqadi.",
+    "optional": "Ixtiyoriy",
+    "you": "Siz"
+  },
+  "language": {
+    "label": "Til",
+    "choose": "Tilni tanlang"
+  },
+  "nav": {
+    "label": "Asosiy menyu",
+    "home": "Bosh sahifa",
+    "map": "Xarita",
+    "start": "Start",
+    "ranks": "Reyting",
+    "profile": "Profil"
+  },
+  "landing": {
+    "heroTitle": "Har bir takror bayrogʻingni koʻtaradi",
+    "heroSubtitle": "Otjimaniye, oʻtirib-turish, press, turnik va yugurish. Telefon sanaydi, sen bellashasan — doʻstlar, klan va butun dunyo bilan. Bepul.",
+    "cta": "Telegram orqali kirish",
+    "ctaHome": "FLEXA’ni ochish",
+    "featuresTitle": "Nimalar bor",
+    "featureCameraTitle": "Kamera har bir takrorni sanaydi",
+    "featureCameraBody": "Faqat toʻliq takror hisoblanadi. Forma boʻyicha maslahatlar oʻz tilingda.",
+    "featureDuelsTitle": "Duellar va darajalar",
+    "featureDuelsBody": "1v1 va 5v5 janglar, darajalar, yulduzlar va mavsumlar.",
+    "featureRunTitle": "Yugur va xaritani egalla",
+    "featureRunBody": "Har bir yugurish sen va klaning uchun hudud egallaydi.",
+    "featureCoachTitle": "AI murabbiy",
+    "featureCoachBody": "Boʻsh vaqtingga mos reja, ovqat rasmidan kaloriya.",
+    "featureClansTitle": "Klanlar",
+    "featureClansBody": "Birga mashq qil, klan urushlarida yut, tumaningni ushlab tur.",
+    "privacyTitle": "Videong telefondan chiqmaydi",
+    "privacyBody": "Takrorlar qurilmangda sanaladi. Bizga faqat raqamlar keladi.",
+    "free": "Hammasi bepul. Obuna ham, reklama ham yoʻq."
+  },
+  "auth": {
+    "title": "Kirish",
+    "subtitle": "FLEXA Telegram akkauntingiz orqali ishlaydi. Parol ham, telefon raqam ham kerak emas.",
+    "telegramButton": "Telegram bilan davom etish",
+    "signingIn": "Kirilmoqda…",
+    "botAccessNote": "Telegram botimiz sizga yozishiga ruxsat soʻraydi. U faqat eslatma va duel taklifi uchun, istalgan payt oʻchirib qoʻyish mumkin.",
+    "terms": "Davom etish orqali 13 yoshdan katta ekaningizni tasdiqlaysiz.",
+    "logout": "Chiqish",
+    "errors": {
+      "cancelled": "Kirish bekor qilindi.",
+      "expired": "Kirish havolasi eskirdi. Qaytadan urinib koʻring.",
+      "invalid": "Telegram akkauntingizni tasdiqlab boʻlmadi. Qaytadan urinib koʻring.",
+      "unavailable": "Telegram orqali kirish hali sozlanmagan.",
+      "generic": "Kirishda xatolik yuz berdi. Qaytadan urinib koʻring."
+    }
+  },
+  "onboarding": {
+    "progress": "Qadam {current}/{total}",
+    "countryTitle": "Qayerda yashaysiz?",
+    "countryBody": "Takrorlaringiz davlatingiz va shahringiz hisobiga yoziladi.",
+    "countrySearch": "Davlatni qidirish",
+    "suggested": "Tavsiya etiladi",
+    "allCountries": "Barcha davlatlar",
+    "cityTitle": "Shahringiz",
+    "cityBody": "“Toshkentda #1” kabi mahalliy reytinglar uchun.",
+    "citySearch": "Shahar nomini yozing",
+    "cityEmpty": "Shahar topilmadi. Boshqacha yozib koʻring.",
+    "nicknameTitle": "Nik tanlang",
+    "nicknameBody": "3–20 ta lotin harfi, raqam yoki _. Doʻstlar sizni shu orqali topadi.",
+    "nicknameLabel": "Nik",
+    "nicknameAvailable": "Boʻsh",
+    "goalTitle": "Maqsadingiz nima?",
+    "levelTitle": "Tayyorgarlik darajangiz",
+    "birthYearLabel": "Tugʻilgan yil",
+    "birthYearHint": "Xavfsiz sozlamalar uchun. Hech kimga koʻrsatilmaydi.",
+    "permissionsTitle": "Birinchi mashqdan oldin",
+    "permissionsCameraTitle": "Kamera — faqat mashq paytida",
+    "permissionsCameraBody": "Poza telefoningizda aniqlanadi. Video hech qachon yuklanmaydi.",
+    "permissionsLocationTitle": "Joylashuv — faqat yugurganda",
+    "permissionsLocationBody": "Masofani oʻlchash va hudud egallash uchun. Marshrutlar shaxsiy.",
+    "permissionsNote": "Brauzerdan ruxsatni faqat oʻsha faoliyatni boshlaganingizda soʻraymiz.",
+    "finishTitle": "Xush kelibsiz!",
+    "finishBody": "Birinchi mashq kamera yangilanishi bilan ochiladi. Hozircha doʻstlarni qoʻshing va profilingizni sozlang.",
+    "finish": "FLEXA’ga oʻtish"
+  },
+  "goals": {
+    "lose_fat": "Ozish",
+    "get_stronger": "Kuchliroq boʻlish",
+    "endurance": "Chidamlilik",
+    "stay_healthy": "Sogʻlom yurish"
+  },
+  "levels": {
+    "beginner": "Boshlovchi",
+    "intermediate": "Oʻrta",
+    "advanced": "Yuqori"
+  },
+  "exercises": {
+    "push_up": "Otjimaniye",
+    "squat": "Oʻtirib-turish",
+    "sit_up": "Press",
+    "pull_up": "Turnik",
+    "run": "Yugurish"
+  },
+  "errors": {
+    "generic": "Xatolik yuz berdi. Qaytadan urinib koʻring.",
+    "network": "Internet yoʻq. Aloqani tekshirib, qaytadan urinib koʻring.",
+    "rateLimited": "Urinishlar juda koʻp. Biroz kuting.",
+    "nickname": {
+      "too_short": "Kamida 3 ta belgi.",
+      "too_long": "Koʻpi bilan 20 ta belgi.",
+      "invalid_chars": "Faqat lotin harflari, raqamlar va _.",
+      "digits_only": "Kamida bitta harf qoʻshing.",
+      "reserved": "Bu nik band qilingan.",
+      "taken": "Bu nik allaqachon olingan."
+    },
+    "birth_year": {
+      "invalid": "Toʻgʻri yil kiriting.",
+      "too_young": "FLEXA 13 yosh va undan kattalar uchun."
+    }
+  },
+  "home": {
+    "greeting": "Salom, {name}!",
+    "todayTitle": "Bugun",
+    "streakLabel": "Ketma-ket kunlar",
+    "streakValue": "{count, plural, other {# kun}}",
+    "questsTitle": "Kunlik vazifalar",
+    "questsEmpty": "Vazifalar birinchi mashqlar bilan ochiladi.",
+    "quickStartTitle": "Tezkor start",
+    "coachTitle": "AI murabbiy",
+    "coachBody": "Murabbiy mashqlarni boʻsh vaqtingizga moslab rejalashtiradi.",
+    "friendsTitle": "Doʻstlar",
+    "friendsBody": "Birga mashq qilish qiziqroq. Doʻstlaringizni taklif qiling.",
+    "friendsCta": "Doʻst qoʻshish",
+    "completeProfile": "Profilni sozlashni yakunlang",
+    "completeProfileCta": "Davom etish"
+  },
+  "start": {
+    "title": "Start",
+    "subtitle": "Faoliyatni tanlang",
+    "available": "Tayyor",
+    "locked": "Tez orada"
+  },
+  "map": {
+    "title": "Xarita",
+    "body": "Davlatlar poygasi va hudud urushi bilan dunyo xaritasi yugurish yangilanishida chiqadi."
+  },
+  "ranks": {
+    "title": "Reyting",
+    "body": "Darajalar, yulduzlar, mavsumlar va reyting jadvallari musobaqa yangilanishida chiqadi."
+  },
+  "profile": {
+    "title": "Profil",
+    "edit": "Profilni tahrirlash",
+    "memberSince": "{date} dan beri aʼzo",
+    "country": "Davlat",
+    "city": "Shahar",
+    "goal": "Maqsad",
+    "level": "Daraja",
+    "noValue": "Koʻrsatilmagan",
+    "friends": "Doʻstlar",
+    "friendsCount": "{count, plural, other {# doʻst}}",
+    "settings": "Sozlamalar",
+    "statsTitle": "Rekordlar",
+    "statsEmpty": "Rekordlaringiz birinchi mashqdan keyin chiqadi.",
+    "notFound": "Oʻyinchi topilmadi."
+  },
+  "friends": {
+    "title": "Doʻstlar",
+    "tabFriends": "Doʻstlar",
+    "tabRequests": "Soʻrovlar",
+    "tabAdd": "Qoʻshish",
+    "empty": "Hali doʻstlar yoʻq. Nik orqali qoʻshing yoki kodingizni ulashing.",
+    "requestsEmpty": "Kutilayotgan soʻrovlar yoʻq.",
+    "incoming": "Kelganlar",
+    "outgoing": "Yuborilganlar",
+    "addByUsername": "Nik orqali qoʻshish",
+    "usernamePlaceholder": "@nik",
+    "send": "Soʻrov yuborish",
+    "requestSent": "Soʻrov yuborildi",
+    "requestAccepted": "Endi doʻstsiz",
+    "alreadyFriends": "Siz allaqachon doʻstsiz",
+    "alreadyRequested": "Soʻrov allaqachon yuborilgan",
+    "notFound": "Bunday nikli oʻyinchi yoʻq",
+    "cannotAddSelf": "Bu oʻzingiz-ku!",
+    "blocked": "Bu oʻyinchini qoʻshib boʻlmaydi",
+    "limitReached": "Kunlik soʻrovlar chegarasiga yetdingiz. Ertaga urinib koʻring.",
+    "myCode": "Mening doʻstlik kodim",
+    "qrTitle": "Mening QR kodim",
+    "qrHint": "Doʻstingiz uni telefon kamerasi bilan skanerlasin.",
+    "shareLink": "Telegramda ulashish",
+    "shareText": "FLEXA’ga qoʻshil — bellashamiz! Doʻstlik kodim: {code}",
+    "removeConfirm": "{name} doʻstlardan oʻchirilsinmi?",
+    "status": {
+      "online": "Onlayn",
+      "training": "Mashqda",
+      "in_match": "Jangda",
+      "offline": "Oflayn"
+    },
+    "level": "Doʻstlik darajasi {level}",
+    "invitePageTitle": "{name} sizni FLEXA’ga taklif qilyapti",
+    "invitePageBody": "Duel qilish, jamoa tuzish va bir-biringizning natijangizni kuzatish uchun doʻst boʻling.",
+    "invitePageCta": "Doʻst qoʻshish",
+    "invitePageSignIn": "Doʻst qoʻshish uchun kiring",
+    "invitePageInvalid": "Bu taklif havolasi yaroqsiz."
+  },
+  "settings": {
+    "title": "Sozlamalar",
+    "language": "Til",
+    "units": "Oʻlchov birliklari",
+    "unitsMetric": "Metrik (km, kg)",
+    "unitsImperial": "Imperial (mil, funt)",
+    "notifications": "Telegram bildirishnomalari",
+    "notificationsBody": "Botimizdan eslatmalar va duel takliflari.",
+    "privacy": "Maxfiylik",
+    "privacyBody": "Kamera videosi qurilmangizdan chiqmaydi. Marshrutlar sukut boʻyicha shaxsiy.",
+    "dataExport": "Maʼlumotlarimni yuklab olish",
+    "dataExportBody": "Siz haqingizda saqlanadigan hamma narsa JSON faylda.",
+    "deleteAccount": "Akkauntni oʻchirish",
+    "deleteAccountBody": "Profil, doʻstlar va barcha maʼlumotlaringiz oʻchiriladi. Buni qaytarib boʻlmaydi.",
+    "deleteConfirmLabel": "Tasdiqlash uchun {word} deb yozing",
+    "deleteConfirmWord": "OʻCHIRISH",
+    "deleteConfirm": "Butunlay oʻchirish",
+    "logout": "Chiqish",
+    "version": "Versiya {version}"
+  },
+  "offline": {
+    "title": "Internet yoʻq",
+    "body": "Aloqani tekshiring. Saqlangan mashqlar internet qaytganda avtomatik yuboriladi."
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "cta": "Bosh sahifaga"
+  },
+  "styleguide": {
+    "title": "Dizayn tizimi",
+    "colors": "Ranglar",
+    "typography": "Shriftlar",
+    "components": "Komponentlar",
+    "sample": "Namuna matn: oʻ gʻ ш ч ў қ ғ ҳ 0123456789"
+  },
+  "a11y": {
+    "skipToContent": "Asosiy qismga oʻtish",
+    "avatarOf": "{name} avatari",
+    "qrCode": "Doʻstlik havolangiz bilan QR kod",
+    "loading": "Yuklanmoqda"
+  },
+  "bot": {
+    "welcome": "FLEXA’ga xush kelibsiz, {name}! 💪\n\nTelefon takrorlarni sanaydi, siz esa doʻstlar, klan va butun dunyo bilan bellashasiz. Ilovani ochish uchun pastdagi tugmani bosing.",
+    "welcomeBack": "Yana xush kelibsiz, {name}! Davom etish uchun tugmani bosing.",
+    "openApp": "FLEXA’ni ochish",
+    "friendInvite": "{name} sizni FLEXA’da doʻst boʻlishga taklif qilyapti. Qabul qilish uchun ilovani oching.",
+    "friendInviteOpen": "Doʻst qoʻshish",
+    "help": "FLEXA bot buyruqlari:\n/start — ilovani ochish\n/lang — tilni oʻzgartirish\n/stop — bildirishnomalarni oʻchirish\n/help — yordam",
+    "langPrompt": "Tilni tanlang:",
+    "langSet": "Til oʻzbekchaga oʻzgartirildi.",
+    "stopDone": "Bildirishnomalar oʻchirildi. Qayta yoqish uchun /start yuboring.",
+    "notificationsOn": "Bildirishnomalar yoqildi.",
+    "unknown": "Bu buyruqni hali bilmayman. /help yuboring.",
+    "descriptionShort": "Haqiqiy sportda bellash: takrorlar, yugurish, duellar va klanlar.",
+    "description": "FLEXA — telefon otjimaniye, oʻtirib-turish, press va turnikni sanaydi, GPS yugurishni oʻlchaydi. Doʻstlar bilan duel qil, klanga qoʻshil va davlatingiz bayrogʻini reytingda koʻtar. Bepul.",
+    "commandStart": "FLEXA’ni ochish",
+    "commandLang": "Tilni oʻzgartirish",
+    "commandStop": "Bildirishnomalarni oʻchirish",
+    "commandHelp": "Yordam"
+  }
+}

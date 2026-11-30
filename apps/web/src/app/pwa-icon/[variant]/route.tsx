@@ -1,0 +1,18 @@
+import { brandIcon } from "../../brand-icon"
+
+const VARIANTS = {
+  "192": { size: 192, maskable: false },
+  "512": { size: 512, maskable: false },
+  "maskable-512": { size: 512, maskable: true },
+} as const
+
+export function generateStaticParams() {
+  return Object.keys(VARIANTS).map((variant) => ({ variant }))
+}
+
+export async function GET(_request: Request, { params }: { params: Promise<{ variant: string }> }) {
+  const { variant } = await params
+  const config = VARIANTS[variant as keyof typeof VARIANTS]
+  if (!config) return new Response("Not found", { status: 404 })
+  return brandIcon(config.size, { maskable: config.maskable })
+}

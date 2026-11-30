@@ -1,0 +1,109 @@
+/*
+ * FLEXA design tokens — palette A "Volt" (dark by default).
+ * Every screen uses only these tokens via Tailwind utilities (bg-bg, text-muted, bg-accent …).
+ * Import after `@import "tailwindcss";` in the app stylesheet.
+ */
+
+@theme {
+  /* Surfaces */
+  --color-bg: #0b0f14;
+  --color-surface: #141a22;
+  --color-surface-2: #1c2430;
+  --color-surface-3: #252f3d;
+  --color-border: #2a3546;
+
+  /* Text — muted passes WCAG AA (≥ 4.5:1) on bg, surface and surface-2 */
+  --color-fg: #f4f7fa;
+  --color-muted: #a3b0c2;
+  --color-subtle: #7d8a9c;
+
+  /* Brand */
+  --color-accent: #c6ff3d; /* electric lime — "Volt" */
+  --color-accent-strong: #b2f01f;
+  --color-on-accent: #0b0f14;
+  --color-accent-2: #22d3ee; /* cyan */
+  --color-on-accent-2: #04232a;
+
+  /* Status */
+  --color-win: #22c55e;
+  --color-loss: #f43f5e;
+  --color-warn: #f59e0b;
+
+  /* Third parties */
+  --color-telegram: #2aabee;
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+
+  /* Elevation */
+  --shadow-card: 0 1px 0 0 rgb(255 255 255 / 0.04) inset, 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  --shadow-glow: 0 0 0 1px rgb(198 255 61 / 0.35), 0 8px 32px -8px rgb(198 255 61 / 0.45);
+
+  /* Motion */
+  --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+
+  --animate-pulse-soft: pulse-soft 2s var(--ease-snap) infinite;
+
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.55;
+    }
+  }
+}
+
+/* Font families come from next/font CSS variables set on <html>. */
+@theme inline {
+  --font-display: var(--font-display-face), "Arial Narrow", "Roboto Condensed", sans-serif;
+  --font-sans: var(--font-sans-face), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    min-height: 100dvh;
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Counters never jump: tabular figures everywhere numbers matter. */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-2);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
