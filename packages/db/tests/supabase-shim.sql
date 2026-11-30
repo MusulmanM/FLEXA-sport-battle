@@ -31,8 +31,8 @@ grant execute on function auth.uid() to anon, authenticated, service_role;
 
 grant usage on schema public to anon, authenticated, service_role;
 
--- Supabase exposes new objects in `public` to the API roles by default.
--- Our migrations must revoke what they do not want exposed — this shim keeps us honest.
-alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
-alter default privileges in schema public grant all on functions to anon, authenticated, service_role;
-alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
+-- Default privileges as observed on a new hosted project (2026-11): objects created by `postgres`
+-- in `public` give the API roles no data access and functions are not executable by PUBLIC.
+-- Every grant must therefore come from our migrations — the tests check that it does.
+alter default privileges in schema public grant truncate, references, trigger on tables to anon, authenticated, service_role;
+alter default privileges in schema public revoke execute on functions from public;

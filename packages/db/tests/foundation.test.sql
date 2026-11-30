@@ -169,3 +169,13 @@ delete from auth.users where id = '11111111-1111-1111-1111-111111111111';
 select tests.ok(not exists (select 1 from public.profiles where id = '11111111-1111-1111-1111-111111111111'), 'profile deleted');
 select tests.ok(not exists (select 1 from public.friendships), 'friendships deleted');
 select tests.ok(not exists (select 1 from public.user_blocks), 'blocks deleted');
+
+-- The server (service role) can do what sign-in, the bot, account deletion and imports need.
+begin;
+set local role service_role;
+insert into public.geo_cities (id, country_code, name, ascii_name, search_text, latitude, longitude)
+values (1, 'UZ', 'Test', 'Test', 'test', 0, 0) on conflict (id) do update set name = excluded.name;
+select tests.ok((select count(*) from public.profile_private) >= 1, 'service role reads private profiles');
+update public.profiles set display_name = display_name where id = '22222222-2222-2222-2222-222222222222';
+select tests.ok((select count(*) from public.profile_by_friend_code('XXXXXXXX')) = 0, 'service role can call the invite card');
+rollback;
