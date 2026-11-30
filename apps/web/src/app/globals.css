@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@flexa/ui/styles.css";
+
+/* Scan the shared UI package for class names. */
+@source "../../../../packages/ui/src";
+
+@layer base {
+  /* Thumb-zone layout: content never hides behind the bottom bar or the iOS home indicator. */
+  .pb-nav {
+    padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+  }
+}

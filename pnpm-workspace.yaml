@@ -1,0 +1,13 @@
+packages:
+  - apps/*
+  - packages/*
+
+autoInstallPeers: true
+engineStrict: true
+
+# Only these dependencies may run install scripts (supply-chain safety).
+allowBuilds:
+  esbuild: true
+  # Prebuilt binaries are used; their install scripts are not needed.
+  "@parcel/watcher": false
+  "@swc/core": false

@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "FLEXA — Flex your strength",
+    "description": "Compete in real sports. Your phone camera counts reps, GPS tracks runs, and every rep moves your flag up the rankings."
+  },
+  "common": {
+    "appName": "FLEXA",
+    "tagline": "Flex your strength",
+    "back": "Back",
+    "next": "Next",
+    "skip": "Skip",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "done": "Done",
+    "retry": "Try again",
+    "close": "Close",
+    "loading": "Loading…",
+    "search": "Search",
+    "edit": "Edit",
+    "copy": "Copy",
+    "copied": "Copied",
+    "share": "Share",
+    "remove": "Remove",
+    "accept": "Accept",
+    "decline": "Decline",
+    "comingSoon": "Coming soon",
+    "comingSoonBody": "We are building this right now. It arrives in an upcoming update.",
+    "optional": "Optional",
+    "you": "You"
+  },
+  "language": {
+    "label": "Language",
+    "choose": "Choose your language"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "map": "Map",
+    "start": "Start",
+    "ranks": "Ranks",
+    "profile": "Profile"
+  },
+  "landing": {
+    "heroTitle": "Every rep moves your flag",
+    "heroSubtitle": "Push-ups, squats, sit-ups, pull-ups and running. Your phone counts, you compete — with friends, your clan and the whole world. Free.",
+    "cta": "Sign in with Telegram",
+    "ctaHome": "Open FLEXA",
+    "featuresTitle": "What you get",
+    "featureCameraTitle": "Camera counts every rep",
+    "featureCameraBody": "Only full reps count. Form hints in your language.",
+    "featureDuelsTitle": "Duels and ranks",
+    "featureDuelsBody": "1v1 and 5v5 battles, tiers, stars and seasons.",
+    "featureRunTitle": "Run and capture the map",
+    "featureRunBody": "Every run claims territory for you and your clan.",
+    "featureCoachTitle": "AI coach",
+    "featureCoachBody": "A plan that fits your free time, calories from a food photo.",
+    "featureClansTitle": "Clans",
+    "featureClansBody": "Train together, win clan wars, hold your district.",
+    "privacyTitle": "Your video never leaves your phone",
+    "privacyBody": "Reps are counted on your device. We only receive the numbers.",
+    "free": "Everything is free. No subscriptions, no ads."
+  },
+  "auth": {
+    "title": "Sign in",
+    "subtitle": "Sign in with Telegram or Google. No passwords, no phone number.",
+    "telegramButton": "Continue with Telegram",
+    "or": "or",
+    "googleButton": "Continue with Google",
+    "signingIn": "Signing you in…",
+    "botAccessNote": "Telegram will ask if our bot may message you. We use it only for reminders and duel invites, and you can turn them off anytime.",
+    "terms": "By continuing you confirm that you are at least 13 years old.",
+    "logout": "Log out",
+    "errors": {
+      "cancelled": "Sign-in was cancelled.",
+      "expired": "The sign-in link expired. Please try again.",
+      "invalid": "We could not verify your Telegram account. Please try again.",
+      "unavailable": "Telegram sign-in is not configured yet.",
+      "generic": "Something went wrong while signing in. Please try again."
+    }
+  },
+  "onboarding": {
+    "progress": "Step {current} of {total}",
+    "countryTitle": "Where do you live?",
+    "countryBody": "Your reps count for your country and city.",
+    "countrySearch": "Search countries",
+    "suggested": "Suggested",
+    "allCountries": "All countries",
+    "cityTitle": "Your city",
+    "cityBody": "For local rankings like “#1 in Tashkent”.",
+    "citySearch": "Start typing your city",
+    "cityEmpty": "No cities found. Try another spelling.",
+    "nicknameTitle": "Pick a nickname",
+    "nicknameBody": "3–20 Latin letters, digits or _. Friends find you by it.",
+    "nicknameLabel": "Nickname",
+    "nicknameAvailable": "Available",
+    "goalTitle": "What is your goal?",
+    "levelTitle": "Your fitness level",
+    "birthYearLabel": "Year of birth",
+    "birthYearHint": "Used for safe defaults. Not shown to anyone.",
+    "permissionsTitle": "Before your first workout",
+    "permissionsCameraTitle": "Camera — only when you train",
+    "permissionsCameraBody": "Pose detection runs on your phone. Video is never uploaded.",
+    "permissionsLocationTitle": "Location — only when you run",
+    "permissionsLocationBody": "To measure distance and capture territory. Routes are private.",
+    "permissionsNote": "We ask the browser for access only when you start that activity.",
+    "finishTitle": "You are in!",
+    "finishBody": "Your first workout unlocks with the camera update. Meanwhile, add friends and set up your profile.",
+    "finish": "Go to FLEXA"
+  },
+  "goals": {
+    "lose_fat": "Lose fat",
+    "get_stronger": "Get stronger",
+    "endurance": "Build endurance",
+    "stay_healthy": "Stay healthy"
+  },
+  "levels": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced"
+  },
+  "exercises": {
+    "push_up": "Push-ups",
+    "squat": "Squats",
+    "sit_up": "Sit-ups",
+    "pull_up": "Pull-ups",
+    "run": "Running"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "No connection. Check your internet and try again.",
+    "rateLimited": "Too many attempts. Please wait a moment.",
+    "nickname": {
+      "too_short": "At least 3 characters.",
+      "too_long": "At most 20 characters.",
+      "invalid_chars": "Only Latin letters, digits and _.",
+      "digits_only": "Add at least one letter.",
+      "reserved": "This nickname is reserved.",
+      "taken": "This nickname is taken."
+    },
+    "birth_year": {
+      "invalid": "Enter a valid year.",
+      "too_young": "FLEXA is for people aged 13 and over."
+    }
+  },
+  "home": {
+    "greeting": "Hi, {name}!",
+    "todayTitle": "Today",
+    "streakLabel": "Day streak",
+    "streakValue": "{count, plural, one {# day} other {# days}}",
+    "questsTitle": "Daily quests",
+    "questsEmpty": "Quests unlock with the first workouts.",
+    "quickStartTitle": "Quick start",
+    "coachTitle": "AI coach",
+    "coachBody": "Your coach will plan workouts around your free time.",
+    "friendsTitle": "Friends",
+    "friendsBody": "Training is better together. Invite your friends.",
+    "friendsCta": "Add friends",
+    "completeProfile": "Finish setting up your profile",
+    "completeProfileCta": "Continue"
+  },
+  "start": {
+    "title": "Start",
+    "subtitle": "Choose an activity",
+    "available": "Ready",
+    "locked": "Soon"
+  },
+  "map": {
+    "title": "Map",
+    "body": "The world map with the country race and the territory war arrives with the running update."
+  },
+  "ranks": {
+    "title": "Ranks",
+    "body": "Tiers, stars, seasons and leaderboards arrive with the competition update."
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit profile",
+    "memberSince": "Member since {date}",
+    "country": "Country",
+    "city": "City",
+    "goal": "Goal",
+    "level": "Level",
+    "noValue": "Not set",
+    "friends": "Friends",
+    "friendsCount": "{count, plural, one {# friend} other {# friends}}",
+    "settings": "Settings",
+    "statsTitle": "Records",
+    "statsEmpty": "Your records appear after your first workout.",
+    "notFound": "Player not found."
+  },
+  "friends": {
+    "title": "Friends",
+    "tabFriends": "Friends",
+    "tabRequests": "Requests",
+    "tabAdd": "Add",
+    "empty": "No friends yet. Add someone by nickname or share your code.",
+    "requestsEmpty": "No pending requests.",
+    "incoming": "Incoming",
+    "outgoing": "Sent",
+    "addByUsername": "Add by nickname",
+    "usernamePlaceholder": "@nickname",
+    "send": "Send request",
+    "requestSent": "Request sent",
+    "requestAccepted": "You are now friends",
+    "alreadyFriends": "You are already friends",
+    "alreadyRequested": "Request already sent",
+    "notFound": "No player with this nickname",
+    "cannotAddSelf": "That is you!",
+    "blocked": "You cannot add this player",
+    "limitReached": "Daily request limit reached. Try again tomorrow.",
+    "myCode": "My friend code",
+    "qrTitle": "My QR code",
+    "qrHint": "Let a friend scan it with their phone camera.",
+    "shareLink": "Share in Telegram",
+    "shareText": "Join me on FLEXA — let's compete! My friend code: {code}",
+    "removeConfirm": "Remove {name} from friends?",
+    "status": {
+      "online": "Online",
+      "training": "Training",
+      "in_match": "In a match",
+      "offline": "Offline"
+    },
+    "level": "Friendship level {level}",
+    "invitePageTitle": "{name} invites you to FLEXA",
+    "invitePageBody": "Become friends to duel, team up and track each other's progress.",
+    "invitePageCta": "Add friend",
+    "invitePageSignIn": "Sign in to add a friend",
+    "invitePageInvalid": "This invite link is not valid."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "units": "Units",
+    "unitsMetric": "Metric (km, kg)",
+    "unitsImperial": "Imperial (mi, lb)",
+    "notifications": "Telegram notifications",
+    "notificationsBody": "Reminders and duel invites from our bot.",
+    "privacy": "Privacy",
+    "privacyBody": "Camera video never leaves your device. Routes are private by default.",
+    "dataExport": "Download my data",
+    "dataExportBody": "A JSON file with everything we store about you.",
+    "deleteAccount": "Delete account",
+    "deleteAccountBody": "Deletes your profile, friends and all your data. This cannot be undone.",
+    "deleteConfirmLabel": "Type {word} to confirm",
+    "deleteConfirmWord": "DELETE",
+    "deleteConfirm": "Delete forever",
+    "logout": "Log out",
+    "version": "Version {version}"
+  },
+  "offline": {
+    "title": "You are offline",
+    "body": "Check your connection. Saved workouts sync automatically when you are back online."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "cta": "Go home"
+  },
+  "styleguide": {
+    "title": "Design system",
+    "colors": "Colors",
+    "typography": "Typography",
+    "components": "Components",
+    "sample": "Sample text: oʻ gʻ ш ч ў қ ғ ҳ 0123456789"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "avatarOf": "Avatar of {name}",
+    "qrCode": "QR code with your friend link",
+    "loading": "Loading"
+  },
+  "bot": {
+    "welcome": "Welcome to FLEXA, {name}! 💪\n\nYour phone counts reps, you compete with friends, your clan and the whole world. Tap the button below to open the app.",
+    "welcomeBack": "Welcome back, {name}! Tap the button to continue.",
+    "openApp": "Open FLEXA",
+    "friendInvite": "{name} invites you to be friends on FLEXA. Open the app to accept.",
+    "friendInviteOpen": "Add friend",
+    "help": "FLEXA bot commands:\n/start — open the app\n/lang — change language\n/stop — stop notifications\n/help — this help",
+    "langPrompt": "Choose your language:",
+    "langSet": "Language changed to English.",
+    "stopDone": "Notifications are off. Send /start to turn them back on.",
+    "notificationsOn": "Notifications are on.",
+    "unknown": "I don't know this command yet. Send /help.",
+    "descriptionShort": "Compete in real sports: reps, runs, duels and clans.",
+    "description": "FLEXA — your phone counts push-ups, squats, sit-ups and pull-ups, GPS tracks runs. Duel friends, join a clan and move your country's flag up the rankings. Free.",
+    "commandStart": "Open FLEXA",
+    "commandLang": "Change language",
+    "commandStop": "Stop notifications",
+    "commandHelp": "Help"
+  }
+}

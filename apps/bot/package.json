@@ -1,0 +1,25 @@
+{
+  "name": "@flexa/bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "FLEXA Telegram bot (grammY). Runs as a webhook inside apps/web in production; long polling locally.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "tsx --env-file-if-exists=../../.env.local src/dev.ts",
+    "setup": "tsx --env-file-if-exists=../../.env.local src/setup.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@flexa/core": "workspace:*",
+    "@flexa/db": "workspace:*",
+    "@flexa/i18n": "workspace:*",
+    "@supabase/supabase-js": "^2.119.2",
+    "grammy": "^1.48.0",
+    "zod": "^4.6.7"
+  }
+}

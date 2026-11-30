@@ -1,0 +1,22 @@
+{
+  "name": "@flexa/i18n",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Locales and ICU messages for every app (web, bot, notifications).",
+  "exports": {
+    ".": "./src/index.ts",
+    "./messages/*.json": "./messages/*.json"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "intl-messageformat": "^12.2.1"
+  },
+  "devDependencies": {
+    "@formatjs/icu-messageformat-parser": "^3.5.23"
+  }
+}
